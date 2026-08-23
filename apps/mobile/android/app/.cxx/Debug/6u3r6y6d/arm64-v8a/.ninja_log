@@ -1,0 +1,26 @@
+# ninja log v5
+5	36	0	C:/Users/Zeltrax/Desktop/adaptivemesh/apps/mobile/android/app/.cxx/Debug/6u3r6y6d/arm64-v8a/CMakeFiles/cmake.verify_globs	35009eb75e73967
+44	3539	8091696055184697	rnreanimated_autolinked_build/CMakeFiles/react_codegen_rnreanimated.dir/react/renderer/components/rnreanimated/States.cpp.o	1d0cfe9b359ac777
+171	3553	8091696055580653	lottiereactnative_autolinked_build/CMakeFiles/react_codegen_lottiereactnative.dir/react/renderer/components/lottiereactnative/States.cpp.o	49e38725f022db5e
+91	3565	8091696055681060	rnskia_autolinked_build/CMakeFiles/react_codegen_rnskia.dir/react/renderer/components/rnskia/States.cpp.o	110cb7ea2dedc0c1
+15	3929	8091696059381447	rnreanimated_autolinked_build/CMakeFiles/react_codegen_rnreanimated.dir/react/renderer/components/rnreanimated/EventEmitters.cpp.o	43efcc0db0fd8a02
+75	4030	8091696060388116	rnskia_autolinked_build/CMakeFiles/react_codegen_rnskia.dir/react/renderer/components/rnskia/EventEmitters.cpp.o	9d70bf930d64bc81
+126	4117	8091696061229291	lottiereactnative_autolinked_build/CMakeFiles/react_codegen_lottiereactnative.dir/lottiereactnative-generated.cpp.o	1d5157f263048db1
+180	4257	8091696062499089	lottiereactnative_autolinked_build/CMakeFiles/react_codegen_lottiereactnative.dir/react/renderer/components/lottiereactnative/EventEmitters.cpp.o	c1ff0be9b5a61919
+162	4265	8091696062736779	lottiereactnative_autolinked_build/CMakeFiles/react_codegen_lottiereactnative.dir/b078f66e3fc321a06b399965439ac881/lottiereactnativeJSI-generated.cpp.o	36af8d3959142c40
+109	4549	8091696065538462	rnskia_autolinked_build/CMakeFiles/react_codegen_rnskia.dir/rnskia-generated.cpp.o	9db8d30db7f4f67e
+117	4557	8091696065573505	rnskia_autolinked_build/CMakeFiles/react_codegen_rnskia.dir/react/renderer/components/rnskia/rnskiaJSI-generated.cpp.o	be6424d524472d1a
+35	4602	8091696066050505	rnreanimated_autolinked_build/CMakeFiles/react_codegen_rnreanimated.dir/react/renderer/components/rnreanimated/rnreanimatedJSI-generated.cpp.o	3d87415fdb62f0fa
+67	4701	8091696067032661	rnreanimated_autolinked_build/CMakeFiles/react_codegen_rnreanimated.dir/rnreanimated-generated.cpp.o	df1456f2ea44e74b
+21	4733	8091696067415893	rnreanimated_autolinked_build/CMakeFiles/react_codegen_rnreanimated.dir/react/renderer/components/rnreanimated/Props.cpp.o	ef1c6befad0c30cb
+2	5126	8091696071310532	CMakeFiles/appmodules.dir/OnLoad.cpp.o	4879f8e40f86220b
+100	5197	8091696072074408	rnskia_autolinked_build/CMakeFiles/react_codegen_rnskia.dir/react/renderer/components/rnskia/ShadowNodes.cpp.o	7b39d8d0d1cbb226
+51	5214	8091696072246861	rnreanimated_autolinked_build/CMakeFiles/react_codegen_rnreanimated.dir/react/renderer/components/rnreanimated/ShadowNodes.cpp.o	ad5d77f8c765604b
+9	5282	8091696072938760	rnreanimated_autolinked_build/CMakeFiles/react_codegen_rnreanimated.dir/react/renderer/components/rnreanimated/ComponentDescriptors.cpp.o	509a5f90f024510c
+144	5408	8091696074180170	lottiereactnative_autolinked_build/CMakeFiles/react_codegen_lottiereactnative.dir/react/renderer/components/lottiereactnative/ShadowNodes.cpp.o	9aa8bae9d7959b7
+83	5547	8091696075545143	rnskia_autolinked_build/CMakeFiles/react_codegen_rnskia.dir/react/renderer/components/rnskia/Props.cpp.o	2fae0bc70049d1b3
+59	5816	8091696078195946	rnskia_autolinked_build/CMakeFiles/react_codegen_rnskia.dir/react/renderer/components/rnskia/ComponentDescriptors.cpp.o	fc4066304234dee6
+134	5986	8091696079873004	lottiereactnative_autolinked_build/CMakeFiles/react_codegen_lottiereactnative.dir/react/renderer/components/lottiereactnative/ComponentDescriptors.cpp.o	67b0a7128aa67ada
+153	6215	8091696082090819	lottiereactnative_autolinked_build/CMakeFiles/react_codegen_lottiereactnative.dir/react/renderer/components/lottiereactnative/Props.cpp.o	f7d5b9469789770e
+28	6378	8091696083743980	CMakeFiles/appmodules.dir/C_/Users/Zeltrax/Desktop/adaptivemesh/apps/mobile/android/app/build/generated/autolinking/src/main/jni/autolinking.cpp.o	7e0c1fb47391e41d
+6378	6506	8091696085060239	C:/Users/Zeltrax/Desktop/adaptivemesh/apps/mobile/android/app/build/intermediates/cxx/Debug/6u3r6y6d/obj/arm64-v8a/libappmodules.so	30311c7de3c3ef49

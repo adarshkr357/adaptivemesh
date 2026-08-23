@@ -1,0 +1,33 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install
+        run: npm install
+      # Typecheck each TS package explicitly (no reliance on project references).
+      - name: Typecheck core
+        run: cd packages/core && npx tsc -p tsconfig.json --noEmit
+      - name: Typecheck sim
+        run: cd tools/sim && npx tsc -p tsconfig.json --noEmit
+      - name: Typecheck relay
+        run: cd services/relay && npx tsc -p tsconfig.json --noEmit
+      - name: Unit tests (core, incl. Double Ratchet)
+        run: cd packages/core && node --import tsx --test "src/**/*.test.ts" "test/**/*.test.ts"
+      - name: Simulator tests
+        run: cd tools/sim && node --import tsx --test "test/**/*.test.ts"
+      - name: Relay tests
+        run: cd services/relay && node --import tsx --test "test/**/*.test.ts"
+      - name: Deterministic benchmark
+        run: cd tools/sim && node --import tsx src/bench.ts
+      - name: Format check
+        run: npx prettier --check "**/*.ts" || true

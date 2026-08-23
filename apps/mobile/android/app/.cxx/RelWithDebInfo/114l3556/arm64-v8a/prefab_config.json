@@ -1,0 +1,11 @@
+{
+  "enabled": true,
+  "prefabPath": "C:\\Users\\Zeltrax\\.gradle\\caches\\modules-2\\files-2.1\\com.google.prefab\\cli\\2.1.0\\aa32fec809c44fa531f01dcfb739b5b3304d3050\\cli-2.1.0-all.jar",
+  "packages": [
+    "C:\\Users\\Zeltrax\\.gradle\\caches\\8.13\\transforms\\22e7e298c1c4208072bb5c8e28e0826a\\transformed\\react-android-0.81.0-release\\prefab",
+    "C:\\Users\\Zeltrax\\Desktop\\adaptivemesh\\apps\\mobile\\node_modules\\react-native-reanimated\\android\\build\\intermediates\\prefab_package\\release\\prefab",
+    "C:\\Users\\Zeltrax\\Desktop\\adaptivemesh\\apps\\mobile\\node_modules\\@shopify\\react-native-skia\\android\\build\\intermediates\\prefab_package\\release\\prefab",
+    "C:\\Users\\Zeltrax\\.gradle\\caches\\8.13\\transforms\\bcfcfb8cc0c76cac64781485113f0789\\transformed\\hermes-android-0.81.0-release\\prefab",
+    "C:\\Users\\Zeltrax\\.gradle\\caches\\8.13\\transforms\\24acaea183713502ff784a7edbe16967\\transformed\\fbjni-0.7.0\\prefab"
+  ]
+}
